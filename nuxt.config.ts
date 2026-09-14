@@ -8,7 +8,7 @@ export default defineNuxtConfig({
     preset: 'static',
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/en/', '/ar/', '/pricing', '/en/pricing', '/ar/pricing', '/projects', '/en/projects', '/ar/projects', '/sitemap.xml', '/robots.txt'],
+      routes: ['/', '/en/', '/ar/', '/pricing', '/en/pricing', '/ar/pricing', '/about', '/en/about', '/ar/about','/projects', '/en/projects', '/ar/projects', '/sitemap.xml', '/robots.txt'],
       failOnError: false,
     },
   },
@@ -17,6 +17,9 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://omarbougma.com',
+      // Web3Forms access key for the contact form (public by design; it only
+      // lets the form send to the inbox it was created for). Set at build time.
+      web3formsKey: process.env.NUXT_PUBLIC_WEB3FORMS_KEY || '',
     },
   },
   modules: ['@nuxtjs/i18n'],

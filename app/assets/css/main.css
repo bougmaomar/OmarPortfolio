@@ -55,7 +55,8 @@ summary,
 label[for] {
   cursor: pointer;
 }
-ul {
+ul,
+ol[role="list"] {
   list-style: none;
 }
 button {

@@ -51,6 +51,23 @@ Pages → your project → **Custom domains → Set up a domain** → enter e.g.
 `omarbougma.com`. If the domain's DNS is on Cloudflare it's one click; otherwise
 add the CNAME they show you. SSL is automatic and free.
 
+## Contact form (Web3Forms)
+
+The homepage contact form posts directly to [Web3Forms](https://web3forms.com)
+from the browser (no backend; free tier covers 250 messages/month). Messages are
+emailed to the address the access key was created for.
+
+1. Go to web3forms.com, enter **contact@omarbougma.com**, and copy the access key
+   they email you.
+2. Cloudflare Pages → project → **Settings → Environment variables** → add
+   `NUXT_PUBLIC_WEB3FORMS_KEY = <your key>` (Production and Preview).
+3. Redeploy. The key is baked in at build time, so a rebuild is required after
+   changing it. For local testing: `NUXT_PUBLIC_WEB3FORMS_KEY=<key> npm run dev`.
+
+The key is public by design (it can only send to that one inbox). Spam is
+filtered with a hidden honeypot field, no captcha. If the key is missing or the
+request fails, the form tells the visitor to use WhatsApp or email instead.
+
 ## Local preview of the production build
 
 ```bash

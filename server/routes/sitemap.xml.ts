@@ -13,6 +13,7 @@ export default defineEventHandler((event) => {
   const pages = [
     { path: '', defaultPriority: '1.0', otherPriority: '0.8' },
     { path: '/pricing', defaultPriority: '0.7', otherPriority: '0.6' },
+    { path: '/about', defaultPriority: '0.6', otherPriority: '0.5' },
   ]
 
   const urlFor = (l: (typeof locales)[number], p: (typeof pages)[number]) =>

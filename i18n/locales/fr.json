@@ -8,6 +8,7 @@
   "nav": {
     "about": "Pourquoi",
     "work": "Expérience",
+    "journey": "Parcours",
     "projects": "Projets",
     "services": "Services",
     "process": "Méthode",
@@ -64,7 +65,8 @@
     ],
     "skillsLabel": "Mes domaines",
     "skills": ["Développement full-stack", "DevOps & déploiement", "Sécurité", "Automatisation", "Infrastructure", "Maintenance"],
-    "note": "Aujourd'hui, je prends ce que j'ai appris en développement, en opérations et en sécurité, et je l'offre directement aux petites entreprises qui en ont le plus besoin."
+    "note": "Aujourd'hui, je prends ce que j'ai appris en développement, en opérations et en sécurité, et je l'offre directement aux petites entreprises qui en ont le plus besoin.",
+    "journeyLink": "Voir mon parcours complet →"
   },
   "services": {
     "eyebrow": "Ce que je construis",
@@ -119,7 +121,9 @@
     ],
     "tip": "Je continuerai à résumer votre monde jusqu'à ce que vous disiez <strong>« c'est ça »</strong>. Aucune pression à dire oui — non convient tout aussi bien.",
     "closingNote": "« Commencez par le pourquoi. Le quoi s'en occupera. »",
-    "location": "Marrakech, Maroc"
+    "location": "Marrakech, Maroc",
+    "formLabel": "Ou écrivez ici",
+    "formSub": "Votre nom, un moyen de vous joindre et quelques mots suffisent. Je réponds sous 24 à 48 h."
   },
   "projects": {
     "eyebrow": "Travaux sélectionnés",
@@ -196,14 +200,13 @@
   },
   "pricing": {
     "seoTitle": "Tarifs - Sites web & applications au Maroc {'|'} Omar Bougma",
-    "seoDescription": "Des prix clairs et fixes en dirhams marocains : page d'atterrissage dès 1 500 DH, site vitrine dès 4 000 DH, site sur mesure dès 5 000 DH, forfaits mensuels dès 150 DH, et mises à jour de contenu dès 50 DH.",
+    "seoDescription": "Des prix clairs et fixes en dirhams marocains : page d'atterrissage dès 1 500 DH, site vitrine dès 4 000 DH, site sur mesure dès 7 000 DH, forfaits mensuels dès 150 DH, et mises à jour de contenu dès 50 DH.",
     "eyebrow": "Tarifs",
     "jump": {
+      "aria": "Aller à une section des tarifs",
       "builds": "Sites web",
-      "payment": "Paiement",
-      "plans": "Forfaits",
-      "updates": "Mises à jour",
-      "seo": "SEO",
+      "plans": "Hébergement",
+      "details": "Détails",
       "cta": "Réserver un appel"
     },
     "title": "Des prix clairs. Sans surprise.",
@@ -216,6 +219,18 @@
       "duration": "30 minutes",
       "cta": "Réserver votre appel gratuit"
     },
+    "legend": {
+      "aria": "Deux prix séparés",
+      "codeTitle": "Développement : payé une fois",
+      "codeDesc": "Les prix des sites couvrent uniquement leur conception et leur développement. L'hébergement n'est pas inclus.",
+      "hostTitle": "Hébergement & maintenance : mensuel, séparé",
+      "hostDesc": "Garder le site en ligne, rapide et sécurisé après le lancement. Voir les forfaits mensuels plus bas."
+    },
+    "devOnly": "Développement uniquement",
+    "hostingMonthly": "Hébergement mensuel",
+    "cardCta": "Demander un devis",
+    "detailsLabel": "Les détails",
+    "detailsTitle": "Tout le reste, si vous voulez creuser.",
     "buildsLabel": "Projets ponctuels",
     "popular": "Choix populaire",
     "builds": [
@@ -224,21 +239,21 @@
         "oldPrice": "2 500 DH",
         "price": "dès 1 500 DH",
         "desc": "Une seule page qui présente votre activité et pousse les visiteurs à vous contacter.",
-        "features": ["Une page conçue autour de votre objectif", "Intégration WhatsApp & contact", "Rapide et pensée mobile d'abord", "2 séries de révisions incluses", "Livrée en une semaine environ"]
+        "features": ["Une page conçue autour de votre objectif", "Intégration WhatsApp & contact", "2 séries de révisions incluses", "Livrée en une semaine environ"]
       },
       {
         "name": "Site vitrine",
         "oldPrice": "5 000 DH",
         "price": "dès 4 000 DH",
         "desc": "Un site complet pour votre entreprise : vos services, votre histoire, et la preuve de votre travail.",
-        "features": ["3 à 6 pages", "Bases SEO pour Google", "Disponible en français, arabe et anglais", "3 séries de révisions incluses", "Facile à mettre à jour après le lancement"]
+        "features": ["3 à 6 pages", "Bases SEO pour Google", "Disponible en français, arabe et anglais", "3 séries de révisions incluses"]
       },
       {
         "name": "Site sur mesure",
-        "price": "dès 5 000 DH+",
+        "price": "dès 7 000 DH",
         "priceNote": "Prix non fixe : il dépend du nombre de pages et des fonctionnalités. Vous recevez tout de même un devis fixe avant de commencer.",
         "desc": "Un site entièrement bâti autour de vos besoins : application web, boutique en ligne, ou ce qu'aucun modèle ne permet.",
-        "features": ["Pages et fonctionnalités adaptées à vous", "Option application web ou boutique en ligne", "Formation incluse à la livraison", "Séries de révisions définies dans le devis", "Le code et les données vous appartiennent"]
+        "features": ["Pages et fonctionnalités adaptées à vous", "Option application web ou boutique en ligne", "Formation incluse à la livraison", "Le code et les données vous appartiennent"]
       }
     ],
     "customNote": "Les outils internes et l'automatisation sont chiffrés au projet. Dites-moi ce qui vous fait perdre du temps, et je vous donne un prix fixe pour l'éliminer.",
@@ -260,7 +275,8 @@
       "note": "Dans tous les cas : si nos chemins se séparent un jour, votre domaine et votre site partent avec vous."
     },
     "plansLabel": "Forfaits mensuels",
-    "plansSub": "Après le lancement, un forfait garde votre site en ligne, rapide et sécurisé. De l'entretien pur : les changements de contenu sont facturés à la modification, juste en dessous.",
+    "plansTitle": "Après le lancement : hébergement & maintenance",
+    "plansSub": "Un forfait garde votre site en ligne, rapide et sécurisé. C'est de l'entretien pur, facturé à part du développement : les changements de contenu sont détaillés plus bas.",
     "plans": [
       { "name": "Basic", "price": "150 DH", "period": "/ mois", "features": ["Hébergement inclus", "Sauvegardes hebdomadaires", "Mises à jour logicielles et de sécurité", "Réponse sous 72 h"] },
       { "name": "Standard", "price": "300 DH", "period": "/ mois", "features": ["Tout le Basic", "Surveillance de disponibilité", "Corrections prioritaires", "Réponse sous 48 h"] },
@@ -298,6 +314,193 @@
     "ctaTitle": "Pas sûr de ce qu'il vous faut ?",
     "ctaSub": "Parlez-moi de votre activité et je vous recommande l'option la plus simple qui fonctionne.",
     "cta": "Démarrer la conversation"
+  },
+  "pricingPreview": {
+    "eyebrow": "Tarifs",
+    "title": "Des prix de départ clairs.",
+    "hosting": "Hébergement et maintenance disponibles séparément à partir de 150 DH/mois.",
+    "cta": "Voir tous les tarifs en détail →"
+  },
+  "contactForm": {
+    "name": "Nom",
+    "contact": "Email ou téléphone",
+    "message": "Message",
+    "placeholder": "Qu'est-ce qui vous amène à me contacter ?",
+    "submit": "Envoyer le message",
+    "sending": "Envoi…",
+    "sentTitle": "Merci, je vous réponds sous 24-48 h.",
+    "sentSub": "Votre message est bien arrivé dans ma boîte.",
+    "failed": "L'envoi n'a pas fonctionné. Écrivez-moi sur WhatsApp ou par email, ça marche à tous les coups.",
+    "errors": {
+      "name": "Indiquez votre nom.",
+      "contact": "Indiquez un email ou un numéro de téléphone valide.",
+      "message": "Écrivez quelques mots."
+    }
+  },
+  "journey": {
+    "seoTitle": "Parcours - développeur full-stack & ingénieur DevOps à Marrakech {'|'} Omar Bougma",
+    "seoDescription": "Du stage à la FST Marrakech à 3,5 ans en agence comme ingénieur DevOps et développeur full-stack, jusqu'à des produits conçus et auto-hébergés seul. Expérience, compétences, formation et langues.",
+    "eyebrow": "Parcours",
+    "title1": "Depuis 2022, j'apprends comment les systèmes",
+    "titleEm": "survivent vraiment",
+    "title2": "au contact des utilisateurs réels — pas seulement comment les construire.",
+    "sub": "Un stage à l'université, trois ans et demi en agence sur des projets clients très différents, puis mes propres produits, hébergés de bout en bout. Chaque étape a ajouté une couche : le développement, puis l'infrastructure, puis la sécurité, puis l'autonomie complète.",
+    "stats": [
+      {
+        "unit": "ans",
+        "label": "d'expérience sur de vrais projets en production"
+      },
+      {
+        "label": "de disponibilité applicative, contre 97 % au départ"
+      },
+      {
+        "unit": "min",
+        "label": "de temps maximal de reprise après incident (RTO)"
+      },
+      {
+        "label": "écrans et modules livrés sur une plateforme BI"
+      }
+    ],
+    "jump": {
+      "aria": "Aller à une section du parcours",
+      "experience": "Expérience",
+      "skills": "Compétences",
+      "education": "Formation",
+      "languages": "Langues"
+    },
+    "timeline": {
+      "eyebrow": "Expérience",
+      "title": "Une progression, pas une liste de postes."
+    },
+    "internship": {
+      "period": "Mai 2022 – janv. 2023",
+      "role": "Stage développeur web",
+      "org": "Université Cadi Ayyad — FST Marrakech",
+      "context": "Mon premier logiciel utilisé par de vraies personnes : un portail pour les doctorants et les enseignants de la faculté.",
+      "wins": [
+        "Portail Angular / Spring Boot pour doctorants et enseignants",
+        "10 h de traitement administratif économisées chaque semaine",
+        "Déploiement ramené de 4 h à 1 h"
+      ]
+    },
+    "agency": {
+      "period": "Nov. 2022 – mai 2026",
+      "role": "Ingénieur DevOps & développeur full-stack",
+      "org": "Alidantek Morocco",
+      "context": "Le cœur de mon expérience : trois ans et demi sur un rôle hybride. J'écrivais le logiciel des clients, puis je faisais tourner l'infrastructure qui le portait.",
+      "tabsAria": "Les deux facettes du rôle",
+      "dev": {
+        "tab": "Développement",
+        "lead": "BlueSky, une plateforme de BI : 6 écrans et modules livrés, dont :",
+        "wins": [
+          "La sélection des indicateurs clés (KPI)",
+          "Un générateur de rapports",
+          "Un module RH"
+        ]
+      },
+      "infra": {
+        "tab": "Infrastructure",
+        "lead": "Des mises en production plus rapides et des applications plus fiables :",
+        "wins": [
+          "Pipelines CI/CD : de 45 min à moins de 10 min",
+          "Conteneurisation Docker : 60 % d'incidents liés à l'environnement en moins",
+          "Disponibilité applicative : de 97 % à 99,5 %",
+          "Requêtes MySQL optimisées : de 800 ms à 200 ms",
+          "Migration de Windows Server vers Linux, Docker et Kubernetes"
+        ]
+      },
+      "clientsLabel": "Projets clients",
+      "clients": [
+        {
+          "tag": "RH · CV",
+          "desc": "Une application de gestion de CV : les centraliser, les trier et les retrouver facilement.",
+          "role": "Refonte de l'infrastructure et déploiement Blue-Green, sans interruption de service."
+        },
+        {
+          "tag": "Musique",
+          "desc": "Une plateforme de gestion pour le secteur de la musique.",
+          "role": "Mise en place et exploitation d'un cluster Azure."
+        },
+        {
+          "tag": "PME",
+          "desc": "Une plateforme pensée pour accompagner les petites et moyennes entreprises."
+        },
+        {
+          "tag": "IA · Juridique",
+          "desc": "Un assistant IA qui répond aux questions d'ordre juridique."
+        },
+        {
+          "tag": "IA · ESG",
+          "desc": "Un assistant conversationnel IA dédié aux questions ESG : environnement, social et gouvernance."
+        }
+      ],
+      "roleLabel": "Ma contribution :"
+    },
+    "own": {
+      "period": "En cours",
+      "role": "Projet personnel",
+      "context": "La preuve que je ne dépends de personne pour livrer un produit fini : MeinLedger, que j'ai conçu, développé et que j'héberge moi-même, de bout en bout.",
+      "meinledger": "Suivi de finances personnelles : valeur nette, dépenses, comptes, objectifs et abonnements.",
+      "wins": [
+        "Conception, développement et mise en production, seul",
+        "Auto-hébergement complet : Docker, Kubernetes, Ansible, Terraform",
+        "Monitoring mis en place et suivi par moi"
+      ]
+    },
+    "skills": {
+      "eyebrow": "Compétences",
+      "title": "Les outils, rangés par usage.",
+      "groups": [
+        "Développement",
+        "Infrastructure & cloud",
+        "CI/CD & automatisation",
+        "Bases de données",
+        "Sécurité & monitoring"
+      ]
+    },
+    "education": {
+      "eyebrow": "Formation",
+      "title": "Les bases.",
+      "items": [
+        {
+          "title": "Licence en informatique",
+          "school": "FST Marrakech",
+          "period": "2021 – 2022"
+        },
+        {
+          "title": "Diplôme de technicien spécialisé en développement informatique",
+          "school": "ISTA Marrakech",
+          "period": "2019 – 2021"
+        }
+      ]
+    },
+    "languages": {
+      "eyebrow": "Langues",
+      "title": "Quatre langues.",
+      "items": [
+        {
+          "name": "Arabe",
+          "level": "Langue maternelle"
+        },
+        {
+          "name": "Français",
+          "level": "Courant"
+        },
+        {
+          "name": "Anglais",
+          "level": "Courant"
+        },
+        {
+          "name": "Allemand",
+          "level": "Notions"
+        }
+      ],
+      "note": "Utile si vos clients sont internationaux : on peut construire votre site dans les langues qu'ils lisent."
+    },
+    "interests": "En dehors du code : cyclisme, course à pied, cybersécurité et robotique.",
+    "ctaTitle": "Un projet en tête ?",
+    "ctaSub": "Parlez-moi de votre activité. Je reviens avec un devis clair et fixe.",
+    "cta": "Démarrer une conversation"
   },
   "faq": {
     "eyebrow": "FAQ",

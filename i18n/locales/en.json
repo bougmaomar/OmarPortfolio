@@ -8,6 +8,7 @@
   "nav": {
     "about": "Why",
     "work": "Experience",
+    "journey": "About",
     "projects": "Projects",
     "services": "Services",
     "process": "Process",
@@ -64,7 +65,8 @@
     ],
     "skillsLabel": "What I worked across",
     "skills": ["Full-stack development", "DevOps & deployment", "Security", "Automation", "Infrastructure", "Maintenance"],
-    "note": "Now I'm taking what I learned across development, operations, and security and offering it directly to the small businesses that need it most."
+    "note": "Now I'm taking what I learned across development, operations, and security and offering it directly to the small businesses that need it most.",
+    "journeyLink": "See my full background →"
   },
   "services": {
     "eyebrow": "What I build",
@@ -119,7 +121,9 @@
     ],
     "tip": "I'll keep summarizing your world back until you say <strong>\"that's right.\"</strong> There's no pressure to say yes — no works just as well.",
     "closingNote": "\"Lead with the why. The what will take care of itself.\"",
-    "location": "Marrakesh, Morocco"
+    "location": "Marrakesh, Morocco",
+    "formLabel": "Or write here",
+    "formSub": "Your name, a way to reach you, and a few words are enough. I reply within 24–48h."
   },
   "projects": {
     "eyebrow": "Selected work",
@@ -196,14 +200,13 @@
   },
   "pricing": {
     "seoTitle": "Pricing - Websites & Apps in Morocco {'|'} Omar Bougma",
-    "seoDescription": "Clear, fixed prices in Moroccan dirhams: landing pages from 1,500 DH, business websites from 4,000 DH, custom websites from 5,000 DH, monthly care plans from 150 DH, and content updates from 50 DH.",
+    "seoDescription": "Clear, fixed prices in Moroccan dirhams: landing pages from 1,500 DH, business websites from 4,000 DH, custom websites from 7,000 DH, monthly care plans from 150 DH, and content updates from 50 DH.",
     "eyebrow": "Pricing",
     "jump": {
+      "aria": "Jump to a pricing section",
       "builds": "Websites",
-      "payment": "Payment",
-      "plans": "Care plans",
-      "updates": "Updates",
-      "seo": "SEO",
+      "plans": "Hosting",
+      "details": "Details",
       "cta": "Book a call"
     },
     "title": "Clear prices. No surprises.",
@@ -216,6 +219,18 @@
       "duration": "30 minutes",
       "cta": "Book your free call"
     },
+    "legend": {
+      "aria": "Two separate prices",
+      "codeTitle": "Development: paid once",
+      "codeDesc": "Website prices cover designing and building the site only. Hosting is not included.",
+      "hostTitle": "Hosting & maintenance: monthly, separate",
+      "hostDesc": "Keeping the site online, fast, and secure after launch. See the monthly plans below."
+    },
+    "devOnly": "Development only",
+    "hostingMonthly": "Monthly hosting",
+    "cardCta": "Ask for a quote",
+    "detailsLabel": "The details",
+    "detailsTitle": "Everything else, if you want to dig in.",
     "buildsLabel": "One-time projects",
     "popular": "Popular choice",
     "builds": [
@@ -224,21 +239,21 @@
         "oldPrice": "2,500 DH",
         "price": "from 1,500 DH",
         "desc": "A single page that presents your business and gets visitors to contact you.",
-        "features": ["One page, designed around your goal", "WhatsApp & contact integration", "Fast and mobile-first", "2 rounds of revisions included", "Delivered in about a week"]
+        "features": ["One page, designed around your goal", "WhatsApp & contact integration", "2 rounds of revisions included", "Delivered in about a week"]
       },
       {
         "name": "Business website",
         "oldPrice": "5,000 DH",
         "price": "from 4,000 DH",
         "desc": "A complete site for your company: your services, your story, and the proof of your work.",
-        "features": ["3 to 6 pages", "SEO foundations for Google", "Available in French, Arabic & English", "3 rounds of revisions included", "Easy to update after launch"]
+        "features": ["3 to 6 pages", "SEO foundations for Google", "Available in French, Arabic & English", "3 rounds of revisions included"]
       },
       {
         "name": "Custom website",
-        "price": "from 5,000 DH+",
+        "price": "from 7,000 DH",
         "priceNote": "Not a fixed price: it depends on the number of pages and features. You still get a fixed quote before we start.",
         "desc": "A site built entirely around your needs: a web app, an online store, or something no template can do.",
-        "features": ["Pages and features shaped to you", "Web app or online store options", "Training included at handover", "Revision rounds agreed in your quote", "You own the code and the data"]
+        "features": ["Pages and features shaped to you", "Web app or online store options", "Training included at handover", "You own the code and the data"]
       }
     ],
     "customNote": "Internal tools and automation are quoted per project. Tell me what eats your time, and I'll give you a fixed price for removing it.",
@@ -260,7 +275,8 @@
       "note": "Either way: if we ever part ways, your domain and your site go with you."
     },
     "plansLabel": "Monthly care plans",
-    "plansSub": "After launch, a care plan keeps your site online, fast, and secure. Pure upkeep: content changes are priced per update, just below.",
+    "plansTitle": "After launch: hosting & maintenance",
+    "plansSub": "A care plan keeps your site online, fast, and secure. It's pure upkeep, billed separately from development: content changes are covered further down.",
     "plans": [
       { "name": "Basic", "price": "150 DH", "period": "/ month", "features": ["Hosting included", "Weekly backups", "Software & security updates", "Response within 72h"] },
       { "name": "Standard", "price": "300 DH", "period": "/ month", "features": ["Everything in Basic", "Uptime monitoring", "Priority fixes", "Response within 48h"] },
@@ -297,6 +313,193 @@
     ],
     "ctaTitle": "Not sure what you need?",
     "ctaSub": "Tell me about your business and I'll recommend the simplest option that works.",
+    "cta": "Start a conversation"
+  },
+  "pricingPreview": {
+    "eyebrow": "Pricing",
+    "title": "Clear starting prices.",
+    "hosting": "Hosting and maintenance available separately from 150 DH/month.",
+    "cta": "See full pricing details →"
+  },
+  "contactForm": {
+    "name": "Name",
+    "contact": "Email or phone",
+    "message": "Message",
+    "placeholder": "What brings you to get in touch?",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "sentTitle": "Thanks, I'll get back to you within 24–48h.",
+    "sentSub": "Your message landed in my inbox.",
+    "failed": "That didn't go through. Message me on WhatsApp or by email instead — those always work.",
+    "errors": {
+      "name": "Please enter your name.",
+      "contact": "Please enter a valid email or phone number.",
+      "message": "Please write a few words."
+    }
+  },
+  "journey": {
+    "seoTitle": "About - full-stack developer & DevOps engineer in Marrakesh {'|'} Omar Bougma",
+    "seoDescription": "From an internship at FST Marrakech to 3.5 years at an agency as a DevOps engineer and full-stack developer, to products I design and self-host alone. Experience, skills, education, and languages.",
+    "eyebrow": "About",
+    "title1": "Since 2022, I've been learning how systems",
+    "titleEm": "actually survive",
+    "title2": "contact with real users — not just how to build them.",
+    "sub": "An internship at the university, three and a half years at an agency on very different client projects, then my own products, hosted end to end. Each step added a layer: development, then infrastructure, then security, then full autonomy.",
+    "stats": [
+      {
+        "unit": "years",
+        "label": "of experience on real production projects"
+      },
+      {
+        "label": "application uptime, up from 97%"
+      },
+      {
+        "unit": "min",
+        "label": "maximum recovery time after an incident (RTO)"
+      },
+      {
+        "label": "screens and modules shipped on a BI platform"
+      }
+    ],
+    "jump": {
+      "aria": "Jump to a section",
+      "experience": "Experience",
+      "skills": "Skills",
+      "education": "Education",
+      "languages": "Languages"
+    },
+    "timeline": {
+      "eyebrow": "Experience",
+      "title": "A progression, not a list of job titles."
+    },
+    "internship": {
+      "period": "May 2022 – Jan 2023",
+      "role": "Web developer intern",
+      "org": "Cadi Ayyad University — FST Marrakech",
+      "context": "My first software used by real people: a portal for the faculty's PhD students and teachers.",
+      "wins": [
+        "Angular / Spring Boot portal for PhD students and teachers",
+        "10 hours of admin work saved every week",
+        "Deployment time cut from 4 hours to 1"
+      ]
+    },
+    "agency": {
+      "period": "Nov 2022 – May 2026",
+      "role": "DevOps Engineer & Full-Stack Developer",
+      "org": "Alidantek Morocco",
+      "context": "The core of my experience: three and a half years in a hybrid role. I wrote the clients' software, then ran the infrastructure it lived on.",
+      "tabsAria": "The two sides of the role",
+      "dev": {
+        "tab": "Development",
+        "lead": "BlueSky, a BI platform: 6 screens and modules shipped, including:",
+        "wins": [
+          "KPI selection",
+          "A report generator",
+          "An HR module"
+        ]
+      },
+      "infra": {
+        "tab": "Infrastructure",
+        "lead": "Faster releases and more reliable applications:",
+        "wins": [
+          "CI/CD pipelines: from 45 min to under 10 min",
+          "Docker containerization: 60% fewer environment-related incidents",
+          "Application uptime: from 97% to 99.5%",
+          "Optimized MySQL queries: from 800 ms to 200 ms",
+          "Migration from Windows Server to Linux, Docker, and Kubernetes"
+        ]
+      },
+      "clientsLabel": "Client projects",
+      "clients": [
+        {
+          "tag": "HR · CVs",
+          "desc": "An app for managing CVs: centralizing, sorting, and finding them easily.",
+          "role": "Infrastructure overhaul and zero-downtime Blue-Green deployment."
+        },
+        {
+          "tag": "Music",
+          "desc": "A management platform for the music industry.",
+          "role": "Set up and ran an Azure cluster."
+        },
+        {
+          "tag": "SMEs",
+          "desc": "A platform built to support small and medium-sized businesses."
+        },
+        {
+          "tag": "AI · Legal",
+          "desc": "An AI assistant that answers legal questions."
+        },
+        {
+          "tag": "AI · ESG",
+          "desc": "A conversational AI assistant for ESG questions: environmental, social, and governance."
+        }
+      ],
+      "roleLabel": "My part:"
+    },
+    "own": {
+      "period": "Ongoing",
+      "role": "Personal project",
+      "context": "Proof that I don't depend on anyone to ship a finished product: MeinLedger, which I designed, built, and host myself, end to end.",
+      "meinledger": "Personal finance tracking: net worth, spending, accounts, goals, and subscriptions.",
+      "wins": [
+        "Design, development, and production release, solo",
+        "Fully self-hosted: Docker, Kubernetes, Ansible, Terraform",
+        "Monitoring set up and watched by me"
+      ]
+    },
+    "skills": {
+      "eyebrow": "Skills",
+      "title": "The tools, grouped by what they're for.",
+      "groups": [
+        "Development",
+        "Infrastructure & cloud",
+        "CI/CD & automation",
+        "Databases",
+        "Security & monitoring"
+      ]
+    },
+    "education": {
+      "eyebrow": "Education",
+      "title": "The foundations.",
+      "items": [
+        {
+          "title": "Bachelor's degree in Computer Science",
+          "school": "FST Marrakech",
+          "period": "2021 – 2022"
+        },
+        {
+          "title": "Specialized Technician Diploma in Software Development",
+          "school": "ISTA Marrakech",
+          "period": "2019 – 2021"
+        }
+      ]
+    },
+    "languages": {
+      "eyebrow": "Languages",
+      "title": "Four languages.",
+      "items": [
+        {
+          "name": "Arabic",
+          "level": "Native"
+        },
+        {
+          "name": "French",
+          "level": "Fluent"
+        },
+        {
+          "name": "English",
+          "level": "Fluent"
+        },
+        {
+          "name": "German",
+          "level": "Basic"
+        }
+      ],
+      "note": "Useful if your customers are international: we can build your site in the languages they read."
+    },
+    "interests": "Outside of code: cycling, running, cybersecurity, and robotics.",
+    "ctaTitle": "Have a project in mind?",
+    "ctaSub": "Tell me about your business. I'll come back with a clear, fixed quote.",
     "cta": "Start a conversation"
   },
   "faq": {

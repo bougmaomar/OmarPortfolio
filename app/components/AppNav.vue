@@ -6,7 +6,7 @@ const localePath = useLocalePath()
 const scrolled = ref(false)
 const menuOpen = ref(false)
 
-const SECTION_IDS = ['work', 'projects', 'services', 'process', 'about', 'faq', 'contact']
+const SECTION_IDS = ['work', 'projects', 'services', 'pricing', 'process', 'about', 'faq', 'contact']
 const NAV_OFFSET = 80
 
 onMounted(() => {
@@ -58,7 +58,7 @@ const homePath = computed(() => {
 })
 
 const links = computed(() => [
-  { label: t('nav.work'), href: `${homePath.value}#work` },
+  { label: t('nav.journey'), href: localePath('/about') },
   { label: t('nav.projects'), href: `${homePath.value}#projects` },
   { label: t('nav.services'), href: `${homePath.value}#services` },
   { label: t('nav.process'), href: `${homePath.value}#process` },

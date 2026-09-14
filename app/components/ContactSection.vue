@@ -75,6 +75,15 @@ const mailtoHref = computed(() =>
         </div>
       </div>
 
+      <!-- Secondary channel: sits below WhatsApp/email, never replaces them. -->
+      <div v-reveal class="contact__form-row">
+        <div>
+          <p class="eyebrow contact__eyebrow">{{ t('contact.formLabel') }}</p>
+          <p class="contact__form-sub">{{ t('contact.formSub') }}</p>
+        </div>
+        <ContactForm />
+      </div>
+
       <div v-reveal class="reveal-d3 contact__bottom">
         <p class="contact__note serif">{{ t('contact.closingNote') }}</p>
         <div class="contact__info">
@@ -170,6 +179,21 @@ const mailtoHref = computed(() =>
 .contact__tip { font-size: 0.9rem; color: var(--pine-faint); line-height: 1.6; max-width: 40ch; }
 .contact__tip :deep(strong) { color: var(--honey-soft); font-weight: 600; }
 
+.contact__form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 6vw, 72px);
+  padding: clamp(32px, 6vw, 52px) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.contact__form-sub {
+  margin-top: 12px;
+  font-size: 0.94rem;
+  color: var(--pine-muted);
+  line-height: 1.65;
+  max-width: 36ch;
+}
+
 .contact__bottom {
   margin-top: clamp(28px, 5vw, 44px);
   display: flex;
@@ -204,6 +228,7 @@ const mailtoHref = computed(() =>
 
 @media (max-width: 768px) {
   .contact__top { grid-template-columns: 1fr; }
+  .contact__form-row { grid-template-columns: 1fr; }
   .contact__info { align-items: flex-start; text-align: left; }
 }
 </style>

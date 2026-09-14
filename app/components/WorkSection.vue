@@ -1,6 +1,7 @@
 <script setup>
 defineProps({ id: String })
 const { t } = useI18n()
+const localePath = useLocalePath()
 
 const introItems = computed(() =>
   [0, 1, 2].map(i => t(`work.introList[${i}]`))
@@ -72,6 +73,7 @@ const skills = computed(() =>
           </ul>
 
           <p v-reveal class="exp-detail__note">{{ t('work.note') }}</p>
+          <NuxtLink v-reveal :to="localePath('/about')" class="exp-detail__link">{{ t('work.journeyLink') }}</NuxtLink>
         </div>
       </div>
     </div>
@@ -235,6 +237,16 @@ const skills = computed(() =>
   border-right: 3px solid var(--honey);
   border-radius: 8px 0 0 8px;
 }
+
+.exp-detail__link {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--honey);
+  transition: color 0.2s var(--ease);
+}
+.exp-detail__link:hover { color: var(--pine); }
 
 @media (max-width: 820px) {
   .work__body { grid-template-columns: 1fr; }

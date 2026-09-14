@@ -95,6 +95,7 @@ useHead(() => ({
            quotes exist, and the brand refuses to ship an empty or fabricated
            proof section. Add <LazyTestimonialsSection> here once real ones land. -->
       <LazyServicesSection id="services" hydrate-on-visible />
+      <LazyPricingPreview id="pricing" hydrate-on-visible />
       <LazyProcessSection id="process" hydrate-on-visible />
       <LazyAboutSection id="about" hydrate-on-visible />
       <LazyFaqSection id="faq" hydrate-on-visible />

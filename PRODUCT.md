@@ -54,12 +54,12 @@ at launch.
 - Services offered: websites & web apps, internal systems/dashboards,
   automation, and ongoing hosting/maintenance/security (monthly care plans).
 - Statically generated (Nuxt 4, `nitro` static preset) and served from a CDN —
-  no server runtime, no backend forms; all conversion is off-site via email,
-  WhatsApp, or a booked call.
+  no server runtime. Conversion happens via WhatsApp, email, a booked call, or
+  the short homepage contact form (sent through Web3Forms, no backend).
 - Trilingual with RTL is a hard, permanent constraint: every surface, component,
   and layout must work in French, English, and right-to-left Arabic.
 - Prices are real and current (landing from 1,500 DH, business site from
-  4,000 DH, custom from 5,000 DH+; care plans 150/300/500 DH per month; content
+  4,000 DH, custom from 7,000 DH; all development-only, hosting separate; care plans 150/300/500 DH per month; content
   updates from 50 DH; ongoing SEO 500 DH/month). Treat these as factual, not
   placeholder — but confirm before changing any number.
 
@@ -91,10 +91,15 @@ at launch.
   - **Abdellah Bougma** — artisan portfolio site delivered for a real client.
 - Experience running real software since 2022 across development, DevOps, and
   security.
+- **Verified metrics (supplied by Omar, shown on /about):** internship at FST
+  Marrakech (May 2022 – Jan 2023: −10h/week admin work, deploys 4h → 1h);
+  Alidantek Morocco (Nov 2022 – May 2026: CI/CD 45 min → <10 min, −60%
+  environment incidents with Docker, uptime 97% → 99.5%, MySQL 800ms → 200ms,
+  6 BI screens/modules on BlueSky); RTO < 30 min; 3.5 years of experience.
+  Use only these figures.
 - **Absences future work must not fabricate:** there are no client testimonials
-  yet (the site marks them "coming soon") and no verified hard metrics — the
-  Experience highlights carry "metric pending" placeholders. Do not invent
-  quotes, customer names, uptime/vulnerability numbers, or case-study results.
+  yet (the site marks them "coming soon"). Do not invent quotes, customer names,
+  or numbers beyond the verified list above.
 
 ## Product Principles
 
