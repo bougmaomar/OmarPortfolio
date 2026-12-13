@@ -200,17 +200,16 @@
   },
   "pricing": {
     "seoTitle": "Tarifs - Sites web & applications au Maroc {'|'} Omar Bougma",
-    "seoDescription": "Des prix clairs et fixes en dirhams marocains : page d'atterrissage dès 2 500 DH, site vitrine dès 5 000 DH, site sur mesure dès 10 000 DH, forfaits mensuels dès 250 DH, et mises à jour de contenu dès 100 DH.",
+    "seoDescription": "Des prix clairs et fixes en dirhams marocains, domaine et hébergement inclus la première année : page d'atterrissage dès 2 000 DH, site vitrine dès 5 000 DH, site sur mesure dès 10 000 DH.",
     "eyebrow": "Tarifs",
     "jump": {
       "aria": "Aller à une section des tarifs",
       "builds": "Sites web",
-      "plans": "Hébergement",
       "details": "Détails",
       "cta": "Réserver un appel"
     },
     "title": "Des prix clairs. Sans surprise.",
-    "sub": "Chaque projet commence par un devis fixe et écrit. Voici des points de départ honnêtes, en dirhams marocains, pour que vous sachiez à quoi vous attendre avant même qu'on se parle.",
+    "sub": "Chaque projet commence par un devis fixe et écrit. Le prix de votre site comprend tout pour la première année : conception, nom de domaine et hébergement. Voici des points de départ honnêtes, en dirhams marocains.",
     "consult": {
       "tag": "Gratuit · Sans engagement",
       "title": "Chaque projet commence par une consultation gratuite de 30 minutes",
@@ -219,15 +218,7 @@
       "duration": "30 minutes",
       "cta": "Réserver votre appel gratuit"
     },
-    "legend": {
-      "aria": "Deux prix séparés",
-      "codeTitle": "Développement : payé une fois",
-      "codeDesc": "Les prix des sites couvrent uniquement leur conception et leur développement. L'hébergement n'est pas inclus.",
-      "hostTitle": "Hébergement & maintenance : mensuel, séparé",
-      "hostDesc": "Garder le site en ligne, rapide et sécurisé après le lancement. Voir les forfaits mensuels plus bas."
-    },
-    "devOnly": "Développement uniquement",
-    "hostingMonthly": "Hébergement mensuel",
+    "included": "Domaine + hébergement inclus la 1ère année",
     "cardCta": "Demander un devis",
     "detailsLabel": "Les détails",
     "detailsTitle": "Tout le reste, si vous voulez creuser.",
@@ -236,8 +227,8 @@
     "builds": [
       {
         "name": "Page d'atterrissage",
-        "oldPrice": "3 500 DH",
-        "price": "dès 2 500 DH",
+        "oldPrice": "3 000 DH",
+        "price": "dès 2 000 DH",
         "desc": "Une seule page qui présente votre activité et pousse les visiteurs à vous contacter.",
         "features": ["Une page conçue autour de votre objectif", "Intégration WhatsApp & contact", "2 séries de révisions incluses", "Livrée en une semaine environ"]
       },
@@ -260,29 +251,20 @@
     "payment": {
       "label": "Comment se passe le paiement",
       "items": [
-        { "title": "0 % au départ, 50 % au premier aperçu, 50 % à la livraison", "desc": "Rien à payer pour commencer. Vous payez la moitié quand vous voyez la première version de votre site, et le reste quand il est en ligne et vous convient." },
+        { "title": "25 % à la validation du devis, 25 % au premier aperçu, 50 % à la livraison", "desc": "Vous réglez 25 % quand vous validez le devis, pour lancer le travail. Puis 25 % quand vous voyez la première version de votre site, et les 50 % restants quand il est en ligne et vous convient." },
         { "title": "Des jalons pour le sur mesure", "desc": "Les grands projets sont découpés en étapes définies dans le devis : vous payez au fil des avancées concrètes." },
         { "title": "Des moyens de paiement simples", "desc": "Virement bancaire ou espèces, selon ce qui vous arrange." },
         { "title": "Une facture, à chaque fois", "desc": "Chaque paiement s'accompagne d'une facture écrite. Tout est sur papier, rien de flou." }
       ]
     },
     "domain": {
-      "label": "Domaine & hébergement : qui paie quoi",
+      "label": "Domaine & hébergement",
       "items": [
-        { "title": "Votre domaine, à votre nom", "desc": "Votre nom de domaine (environ 100 à 400 DH par an selon l'extension) est enregistré à votre nom, et vous payez le prix réel du registrar, facture à l'appui. Aucune marge cachée, jamais. Je m'occupe de la partie technique." },
-        { "title": "L'hébergement, déjà couvert", "desc": "L'hébergement est inclus dans chaque forfait mensuel. Pas de forfait ? Je vous installe sur un hébergement que vous payez directement, avec remise de tous les accès." }
+        { "title": "Inclus la première année", "desc": "Votre nom de domaine (.ma, .com ou .net) et l'hébergement sont compris dans le prix de votre site pendant 12 mois. Le domaine est enregistré à votre nom. Rien à acheter, rien à configurer : je m'occupe de tout." },
+        { "title": "Après la première année", "desc": "On en parle ensemble, simplement. Je vous propose la formule la plus adaptée à votre site, ou je vous remets tous les accès pour que vous payiez le domaine et l'hébergement directement, au prix réel." }
       ],
-      "note": "Dans tous les cas : si nos chemins se séparent un jour, votre domaine et votre site partent avec vous."
+      "note": "Dans tous les cas : le domaine est à votre nom, et si nos chemins se séparent un jour, votre site part avec vous."
     },
-    "plansLabel": "Forfaits mensuels",
-    "plansTitle": "Après le lancement : hébergement & maintenance",
-    "plansSub": "Un forfait garde votre site en ligne, rapide et sécurisé. C'est de l'entretien pur, facturé à part du développement : les changements de contenu sont détaillés plus bas.",
-    "plans": [
-      { "name": "Basic", "price": "250 DH", "period": "/ mois", "features": ["Hébergement inclus", "Sauvegardes hebdomadaires", "Mises à jour logicielles et de sécurité", "Réponse sous 72 h"] },
-      { "name": "Standard", "price": "500 DH", "period": "/ mois", "features": ["Tout le Basic", "Surveillance de disponibilité", "Corrections prioritaires", "Réponse sous 48 h"] },
-      { "name": "Premium", "price": "800 DH", "period": "/ mois", "features": ["Tout le Standard", "Renforcement de la sécurité", "Rapport mensuel de santé", "Réponse sous 24 h"] }
-    ],
-    "plansNote": "Avantage forfait : 2 petites mises à jour de contenu par mois sont incluses, gratuitement.",
     "updates": {
       "label": "Mises à jour de contenu",
       "sub": "Payez à la modification, sans abonnement. Vous connaissez le prix avant qu'on touche à quoi que ce soit.",
@@ -308,7 +290,7 @@
     "notesLabel": "Bon à savoir",
     "notes": [
       "Un devis fixe par écrit avant tout travail. Le prix ne bouge pas.",
-      "Rien à payer au départ : 50 % au premier aperçu, 50 % à la livraison.",
+      "25 % à la validation du devis, 25 % au premier aperçu, 50 % à la livraison.",
       "Tout vous appartient : domaine, hébergement, code et contenu. Toujours."
     ],
     "ctaTitle": "Pas sûr de ce qu'il vous faut ?",
@@ -318,7 +300,7 @@
   "pricingPreview": {
     "eyebrow": "Tarifs",
     "title": "Des prix de départ clairs.",
-    "hosting": "Hébergement et maintenance disponibles séparément à partir de 250 DH/mois.",
+    "hosting": "Domaine et hébergement inclus la première année.",
     "cta": "Voir tous les tarifs en détail →"
   },
   "contactForm": {
@@ -510,7 +492,7 @@
       { "q": "Combien de temps ça prend ?", "a": "Généralement quelques semaines, selon l'ampleur. Je vous donne un calendrier réaliste avant de commencer." },
       { "q": "Que dois-je préparer ?", "a": "Très peu : votre contenu et une idée de ce que vous voulez. Je guide le reste, en langage clair." },
       { "q": "Est-ce que je possède vraiment tout ?", "a": "Oui. Chaque site, outil et compte vous appartient, code et contenu inclus. Aucun verrouillage, jamais." },
-      { "q": "Que se passe-t-il après le lancement ?", "a": "Je peux le garder en marche via un forfait mensuel : hébergement, mises à jour, sauvegardes et sécurité. Voir Services ci-dessus." }
+      { "q": "Que se passe-t-il après le lancement ?", "a": "La première année, le domaine et l'hébergement sont inclus. Ensuite, on en parle ensemble : je peux continuer à le garder en marche (hébergement, mises à jour, sauvegardes et sécurité), ou vous remettre tous les accès." }
     ]
   }
 }

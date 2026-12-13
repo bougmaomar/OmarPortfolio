@@ -200,17 +200,16 @@
   },
   "pricing": {
     "seoTitle": "Pricing - Websites & Apps in Morocco {'|'} Omar Bougma",
-    "seoDescription": "Clear, fixed prices in Moroccan dirhams: landing pages from 2,500 DH, business websites from 5,000 DH, custom websites from 10,000 DH, monthly care plans from 250 DH, and content updates from 100 DH.",
+    "seoDescription": "Clear, fixed prices in Moroccan dirhams, with domain and hosting included for the first year: landing pages from 2,000 DH, business websites from 5,000 DH, custom websites from 10,000 DH.",
     "eyebrow": "Pricing",
     "jump": {
       "aria": "Jump to a pricing section",
       "builds": "Websites",
-      "plans": "Hosting",
       "details": "Details",
       "cta": "Book a call"
     },
     "title": "Clear prices. No surprises.",
-    "sub": "Every project starts with a fixed, written quote. These are honest starting points in Moroccan dirhams, so you know what to expect before we even talk.",
+    "sub": "Every project starts with a fixed, written quote. Your website's price covers everything for the first year: design, domain name, and hosting. These are honest starting points in Moroccan dirhams.",
     "consult": {
       "tag": "Free · No obligation",
       "title": "Every project starts with a free 30-minute consultation",
@@ -219,15 +218,7 @@
       "duration": "30 minutes",
       "cta": "Book your free call"
     },
-    "legend": {
-      "aria": "Two separate prices",
-      "codeTitle": "Development: paid once",
-      "codeDesc": "Website prices cover designing and building the site only. Hosting is not included.",
-      "hostTitle": "Hosting & maintenance: monthly, separate",
-      "hostDesc": "Keeping the site online, fast, and secure after launch. See the monthly plans below."
-    },
-    "devOnly": "Development only",
-    "hostingMonthly": "Monthly hosting",
+    "included": "Domain + hosting included for year one",
     "cardCta": "Ask for a quote",
     "detailsLabel": "The details",
     "detailsTitle": "Everything else, if you want to dig in.",
@@ -236,8 +227,8 @@
     "builds": [
       {
         "name": "Landing page",
-        "oldPrice": "3,500 DH",
-        "price": "from 2,500 DH",
+        "oldPrice": "3,000 DH",
+        "price": "from 2,000 DH",
         "desc": "A single page that presents your business and gets visitors to contact you.",
         "features": ["One page, designed around your goal", "WhatsApp & contact integration", "2 rounds of revisions included", "Delivered in about a week"]
       },
@@ -260,29 +251,20 @@
     "payment": {
       "label": "How payment works",
       "items": [
-        { "title": "0% to start, 50% at first look, 50% at delivery", "desc": "Nothing up front. You pay half when you see the first version of your site, and the rest once it's live and you're happy with it." },
+        { "title": "25% when you accept the quote, 25% at first look, 50% at delivery", "desc": "You pay 25% when you accept the quote, to get the work started. Then 25% when you see the first version of your site, and the remaining 50% once it's live and you're happy with it." },
         { "title": "Milestones for custom projects", "desc": "Bigger builds are split into steps agreed in the quote, so you pay as real progress lands." },
         { "title": "Simple payment methods", "desc": "Bank transfer or cash, whichever is easiest for you." },
         { "title": "An invoice, every time", "desc": "Every payment comes with a written invoice. Everything on paper, nothing vague." }
       ]
     },
     "domain": {
-      "label": "Domain & hosting: what's what",
+      "label": "Domain & hosting",
       "items": [
-        { "title": "Your domain, in your name", "desc": "Your domain name (about 100–400 DH per year depending on the extension) is registered in your name, and you pay the registrar's real price, invoice shown. No markup, ever. I handle the technical setup." },
-        { "title": "Hosting, already covered", "desc": "Hosting is included in every care plan. No care plan? I set you up on hosting you pay for directly, and hand over full access." }
+        { "title": "Included for the first year", "desc": "Your domain name (.ma, .com, or .net) and hosting are covered by your website's price for 12 months. The domain is registered in your name. Nothing to buy, nothing to set up: I handle all of it." },
+        { "title": "After the first year", "desc": "We talk it through together, simply. I suggest the option that fits your site, or I hand over full access so you pay for the domain and hosting directly, at the real price." }
       ],
-      "note": "Either way: if we ever part ways, your domain and your site go with you."
+      "note": "Either way: the domain is in your name, and if we ever part ways, your site goes with you."
     },
-    "plansLabel": "Monthly care plans",
-    "plansTitle": "After launch: hosting & maintenance",
-    "plansSub": "A care plan keeps your site online, fast, and secure. It's pure upkeep, billed separately from development: content changes are covered further down.",
-    "plans": [
-      { "name": "Basic", "price": "250 DH", "period": "/ month", "features": ["Hosting included", "Weekly backups", "Software & security updates", "Response within 72h"] },
-      { "name": "Standard", "price": "500 DH", "period": "/ month", "features": ["Everything in Basic", "Uptime monitoring", "Priority fixes", "Response within 48h"] },
-      { "name": "Premium", "price": "800 DH", "period": "/ month", "features": ["Everything in Standard", "Security hardening", "Monthly health report", "Response within 24h"] }
-    ],
-    "plansNote": "Care plan perk: 2 small content updates per month are included, free.",
     "updates": {
       "label": "Content updates",
       "sub": "Pay per change, no subscription. You know the price before anything is touched.",
@@ -308,7 +290,7 @@
     "notesLabel": "Good to know",
     "notes": [
       "A fixed quote in writing before any work starts. The price doesn't move.",
-      "Nothing to pay up front: 50% at first look, 50% at delivery.",
+      "25% when you accept the quote, 25% at first look, 50% at delivery.",
       "Everything is yours: domain, hosting, code, and content. Always."
     ],
     "ctaTitle": "Not sure what you need?",
@@ -318,7 +300,7 @@
   "pricingPreview": {
     "eyebrow": "Pricing",
     "title": "Clear starting prices.",
-    "hosting": "Hosting and maintenance available separately from 250 DH/month.",
+    "hosting": "Domain and hosting included for the first year.",
     "cta": "See full pricing details →"
   },
   "contactForm": {
@@ -510,7 +492,7 @@
       { "q": "How long does it take?", "a": "Usually a few weeks, depending on scope. I'll give you a realistic timeline before we begin." },
       { "q": "What do I need to prepare?", "a": "Very little: your content and a rough sense of what you want. I'll guide the rest in plain language." },
       { "q": "Do I really own everything?", "a": "Yes. Every site, tool, and account is yours, code and content included. No lock-in, ever." },
-      { "q": "What happens after launch?", "a": "I can keep it running through a monthly care plan: hosting, updates, backups, and security. See Services above." }
+      { "q": "What happens after launch?", "a": "For the first year, the domain and hosting are included. After that, we talk it through: I can keep it running for you (hosting, updates, backups, and security), or hand over full access." }
     ]
   }
 }

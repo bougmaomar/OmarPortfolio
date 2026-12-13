@@ -1,6 +1,6 @@
 <script setup>
-// The two kinds of price on the site, told apart at a glance:
-// `code` = one-time development, `server` = monthly hosting & maintenance.
+// Small line icons for prices: `server` marks hosting & maintenance (used in
+// the homepage pricing preview), `code` marks development work.
 defineProps({ kind: { type: String, default: 'code' }, size: { type: Number, default: 18 } })
 </script>
 

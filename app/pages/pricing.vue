@@ -23,15 +23,6 @@ const builds = computed(() =>
   }))
 )
 
-const plans = computed(() =>
-  [0, 1, 2].map(i => ({
-    name: t(`pricing.plans[${i}].name`),
-    price: t(`pricing.plans[${i}].price`),
-    period: t(`pricing.plans[${i}].period`),
-    features: [0, 1, 2, 3].map(j => t(`pricing.plans[${i}].features[${j}]`)),
-  }))
-)
-
 const payment = computed(() =>
   [0, 1, 2, 3].map(i => ({
     title: t(`pricing.payment.items[${i}].title`),
@@ -79,34 +70,12 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
         <div class="wrap p-subnav__inner">
           <div class="p-subnav__links">
             <a href="#builds">{{ t('pricing.jump.builds') }}</a>
-            <a href="#plans">{{ t('pricing.jump.plans') }}</a>
             <a href="#details">{{ t('pricing.jump.details') }}</a>
           </div>
           <a :href="`${homePath}#contact`" class="p-subnav__cta">{{ t('pricing.jump.cta') }}</a>
         </div>
       </nav>
 
-      <!-- One legend explains the split once, so the cards don't repeat it. -->
-      <section class="p-legend" :aria-label="t('pricing.legend.aria')">
-        <div class="wrap">
-          <div v-reveal class="p-legend__grid">
-            <div class="p-legend__item">
-              <span class="p-legend__icon"><PriceKindIcon kind="code" :size="22" /></span>
-              <div>
-                <p class="p-legend__title">{{ t('pricing.legend.codeTitle') }}</p>
-                <p class="p-legend__desc">{{ t('pricing.legend.codeDesc') }}</p>
-              </div>
-            </div>
-            <div class="p-legend__item">
-              <span class="p-legend__icon p-legend__icon--server"><PriceKindIcon kind="server" :size="22" /></span>
-              <div>
-                <p class="p-legend__title">{{ t('pricing.legend.hostTitle') }}</p>
-                <p class="p-legend__desc">{{ t('pricing.legend.hostDesc') }}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <section id="builds" class="p-builds">
         <div class="wrap">
@@ -121,8 +90,8 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
             >
               <span v-if="i === 1" class="p-card__badge">{{ t('pricing.popular') }}</span>
               <p class="p-kind">
-                <PriceKindIcon kind="code" :size="15" />
-                {{ t('pricing.devOnly') }}
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                {{ t('pricing.included') }}
               </p>
               <h2 class="p-card__name">{{ b.name }}</h2>
               <p class="p-card__price serif">
@@ -141,36 +110,6 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
         </div>
       </section>
 
-      <section id="plans" class="p-plans">
-        <div class="wrap">
-          <p v-reveal class="eyebrow p-plans__eyebrow">{{ t('pricing.plansLabel') }}</p>
-          <h2 v-reveal class="p-plans__title serif">{{ t('pricing.plansTitle') }}</h2>
-          <p v-reveal class="p-plans__sub">{{ t('pricing.plansSub') }}</p>
-          <div class="p-plans__grid">
-            <article
-              v-for="(p, i) in plans"
-              :key="i"
-              v-reveal
-              :class="[`reveal-d${i + 1}`, i === 1 && 'p-plan--featured']"
-              class="p-plan"
-            >
-              <span v-if="i === 1" class="p-plan__badge">{{ t('pricing.popular') }}</span>
-              <p class="p-kind p-kind--dark">
-                <PriceKindIcon kind="server" :size="15" />
-                {{ t('pricing.hostingMonthly') }}
-              </p>
-              <h3 class="p-plan__name">{{ p.name }}</h3>
-              <p class="p-plan__price serif">
-                {{ p.price }} <span class="p-plan__period">{{ p.period }}</span>
-              </p>
-              <ul class="p-plan__features" role="list">
-                <li v-for="(f, j) in p.features" :key="j">{{ f }}</li>
-              </ul>
-            </article>
-          </div>
-          <p v-reveal class="p-plans__note">{{ t('pricing.plansNote') }}</p>
-        </div>
-      </section>
 
       <section id="details" class="p-details">
         <div class="wrap p-details__layout">
@@ -364,45 +303,9 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
 .p-subnav__cta:hover { background: var(--honey-soft); }
 
 /* Anchor targets clear the fixed nav (68px) + sticky sub-nav (52px). */
-#builds, #plans, #details { scroll-margin-top: 128px; }
+#builds, #details { scroll-margin-top: 128px; }
 
-/* ─── Legend: development vs hosting ─── */
-.p-legend { padding-top: clamp(36px, 6vw, 52px); }
-.p-legend__grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: #fff;
-  border: 1px solid #DCE1D7;
-  border-radius: 14px;
-}
-.p-legend__item {
-  display: flex;
-  gap: 16px;
-  align-items: flex-start;
-  padding: clamp(20px, 3vw, 28px);
-}
-.p-legend__item + .p-legend__item { border-inline-start: 1px solid #DCE1D7; }
-.p-legend__icon {
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  background: var(--paper-2);
-  color: var(--pine);
-}
-.p-legend__icon--server { background: var(--pine); color: var(--paper); }
-.p-legend__title { font-size: 1rem; font-weight: 600; color: var(--ink); }
-.p-legend__desc {
-  margin-top: 4px;
-  font-size: 0.92rem;
-  color: var(--ink-soft);
-  line-height: 1.6;
-  max-width: 46ch;
-}
-
-/* ─── Kind tag (code vs server) on every priced card ─── */
+/* ─── "Domain + hosting included" tag on every site card ─── */
 .p-kind {
   display: inline-flex;
   align-items: center;
@@ -417,11 +320,10 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
   line-height: 1.3;
   margin-bottom: 14px;
 }
-.p-kind--dark { color: var(--paper-dim); background: rgba(255, 255, 255, 0.08); }
 
 /* ─── One-time projects ─── */
 .p-builds {
-  padding: clamp(44px, 7vw, 72px) 0 clamp(56px, 9vw, 88px);
+  padding: clamp(48px, 8vw, 80px) 0 clamp(56px, 9vw, 88px);
 }
 .p-builds__grid {
   margin-top: clamp(24px, 4vw, 36px);
@@ -439,8 +341,7 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
   flex-direction: column;
 }
 .p-card--featured { border-color: var(--honey); }
-.p-card__badge,
-.p-plan__badge {
+.p-card__badge {
   position: absolute;
   top: -12px;
   inset-inline-end: clamp(24px, 3vw, 32px);
@@ -533,100 +434,13 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
   text-underline-offset: 3px;
 }
 
-/* ─── After launch: monthly hosting & maintenance ─── */
-.p-plans {
-  background: var(--pine);
-  color: var(--paper);
-  padding: clamp(56px, 9vw, 88px) 0;
-}
-.p-plans__eyebrow { color: var(--honey-soft); }
-.p-plans__title {
-  margin-top: 12px;
-  font-size: clamp(1.6rem, 3.2vw, 2.2rem);
-  font-weight: 400;
-  line-height: 1.2;
-  color: var(--paper);
-  max-width: 26ch;
-}
-.p-plans__sub {
-  margin-top: 14px;
-  max-width: 56ch;
-  font-size: 0.98rem;
-  color: var(--paper-dim);
-  line-height: 1.7;
-}
-.p-plans__grid {
-  margin-top: clamp(28px, 4vw, 40px);
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: clamp(16px, 2.5vw, 24px);
-}
-.p-plan {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 14px;
-  padding: clamp(24px, 3vw, 32px);
-}
-.p-plan--featured { border-color: var(--honey); }
-.p-plan__name {
-  font-size: 0.98rem;
-  font-weight: 600;
-  color: var(--paper);
-}
-.p-plan__price {
-  margin-top: 8px;
-  font-size: clamp(1.6rem, 2.6vw, 2rem);
-  font-weight: 500;
-  color: var(--paper);
-  line-height: 1.1;
-}
-.p-plan__period,
 .p-rows__period {
   font-size: 0.85rem;
   font-family: 'Inter', sans-serif;
   font-weight: 500;
-  color: rgba(238, 240, 234, 0.6);
+  color: var(--sage);
 }
-.p-rows__period { color: var(--sage); }
-[dir="rtl"] .p-plan__period,
 [dir="rtl"] .p-rows__period { font-family: 'Cairo', sans-serif; }
-.p-plan__features {
-  margin-top: 18px;
-  padding-top: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.p-plan__features li {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  font-size: 0.9rem;
-  color: rgba(238, 240, 234, 0.85);
-  line-height: 1.5;
-}
-.p-plan__features li::before {
-  content: '✓';
-  flex-shrink: 0;
-  color: rgba(238, 240, 234, 0.6);
-  font-weight: 700;
-  font-size: 0.85rem;
-}
-.p-plans__note {
-  margin-top: clamp(24px, 4vw, 32px);
-  padding: 16px 20px;
-  border-inline-start: 3px solid var(--honey-soft);
-  background: rgba(255, 255, 255, 0.06);
-  border-radius: 8px;
-  font-size: 0.94rem;
-  color: var(--paper-dim);
-  line-height: 1.6;
-  max-width: 62ch;
-}
 
 /* ─── Details accordion ─── */
 .p-details {
@@ -827,10 +641,7 @@ const notes = computed(() => [0, 1, 2].map(i => t(`pricing.notes[${i}]`)))
 .p-consult .btn { margin-top: 18px; }
 
 @media (max-width: 860px) {
-  .p-legend__grid { grid-template-columns: 1fr; }
-  .p-legend__item + .p-legend__item { border-inline-start: none; border-top: 1px solid #DCE1D7; }
   .p-builds__grid { grid-template-columns: 1fr; }
-  .p-plans__grid { grid-template-columns: 1fr; }
   .p-details__layout { grid-template-columns: 1fr; gap: 24px; }
   .p-end__layout { grid-template-columns: 1fr; }
 }

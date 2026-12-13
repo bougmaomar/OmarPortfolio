@@ -42,8 +42,8 @@ at launch.
   the client's world back until they say "that's right."
 - Contact is direct and local: email (bougmaomar2022@gmail.com) and WhatsApp
   (0629071889 / +212 629071889), plus a persistent WhatsApp button.
-- Pricing is fixed and stated in Moroccan dirhams up front. Payment: 0% to start,
-  50% at first look, 50% at delivery; bank transfer or cash; a written invoice
+- Pricing is fixed and stated in Moroccan dirhams up front. Payment: 25% when the quote
+  is accepted, 25% at first look, 50% at delivery; bank transfer or cash; a written invoice
   every time. Domains are registered in the client's name at registrar cost with
   no markup.
 - The site is trilingual FR / AR / EN with full RTL for Arabic. French is the
@@ -58,8 +58,8 @@ at launch.
   the short homepage contact form (sent through Web3Forms, no backend).
 - Trilingual with RTL is a hard, permanent constraint: every surface, component,
   and layout must work in French, English, and right-to-left Arabic.
-- Prices are real and current (landing from 2,500 DH, business site from
-  5,000 DH, custom from 10,000 DH; all development-only, hosting separate; care plans 250/500/800 DH per month; content
+- Prices are real and current (landing from 2,000 DH, business site from
+  5,000 DH, custom from 10,000 DH; domain + hosting included for year one; what happens after is discussed in person, no subscription prices shown; content
   updates from 100 DH, new page from 500 DH; ongoing SEO 1,000 DH/month; set against Casablanca/Rabat
   freelancer rates in Dec 2026). Treat these as factual, not
   placeholder — but confirm before changing any number.
