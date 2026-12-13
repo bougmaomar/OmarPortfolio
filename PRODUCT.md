@@ -58,9 +58,10 @@ at launch.
   the short homepage contact form (sent through Web3Forms, no backend).
 - Trilingual with RTL is a hard, permanent constraint: every surface, component,
   and layout must work in French, English, and right-to-left Arabic.
-- Prices are real and current (landing from 1,500 DH, business site from
-  4,000 DH, custom from 7,000 DH; all development-only, hosting separate; care plans 150/300/500 DH per month; content
-  updates from 50 DH; ongoing SEO 500 DH/month). Treat these as factual, not
+- Prices are real and current (landing from 2,500 DH, business site from
+  5,000 DH, custom from 10,000 DH; all development-only, hosting separate; care plans 250/500/800 DH per month; content
+  updates from 100 DH, new page from 500 DH; ongoing SEO 1,000 DH/month; set against Casablanca/Rabat
+  freelancer rates in Dec 2026). Treat these as factual, not
   placeholder — but confirm before changing any number.
 
 ## Brand Commitments

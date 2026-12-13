@@ -200,7 +200,7 @@
   },
   "pricing": {
     "seoTitle": "Pricing - Websites & Apps in Morocco {'|'} Omar Bougma",
-    "seoDescription": "Clear, fixed prices in Moroccan dirhams: landing pages from 1,500 DH, business websites from 4,000 DH, custom websites from 7,000 DH, monthly care plans from 150 DH, and content updates from 50 DH.",
+    "seoDescription": "Clear, fixed prices in Moroccan dirhams: landing pages from 2,500 DH, business websites from 5,000 DH, custom websites from 10,000 DH, monthly care plans from 250 DH, and content updates from 100 DH.",
     "eyebrow": "Pricing",
     "jump": {
       "aria": "Jump to a pricing section",
@@ -236,21 +236,21 @@
     "builds": [
       {
         "name": "Landing page",
-        "oldPrice": "2,500 DH",
-        "price": "from 1,500 DH",
+        "oldPrice": "3,500 DH",
+        "price": "from 2,500 DH",
         "desc": "A single page that presents your business and gets visitors to contact you.",
         "features": ["One page, designed around your goal", "WhatsApp & contact integration", "2 rounds of revisions included", "Delivered in about a week"]
       },
       {
         "name": "Business website",
-        "oldPrice": "5,000 DH",
-        "price": "from 4,000 DH",
+        "oldPrice": "6,500 DH",
+        "price": "from 5,000 DH",
         "desc": "A complete site for your company: your services, your story, and the proof of your work.",
         "features": ["3 to 6 pages", "SEO foundations for Google", "Available in French, Arabic & English", "3 rounds of revisions included"]
       },
       {
         "name": "Custom website",
-        "price": "from 7,000 DH",
+        "price": "from 10,000 DH",
         "priceNote": "Not a fixed price: it depends on the number of pages and features. You still get a fixed quote before we start.",
         "desc": "A site built entirely around your needs: a web app, an online store, or something no template can do.",
         "features": ["Pages and features shaped to you", "Web app or online store options", "Training included at handover", "You own the code and the data"]
@@ -278,17 +278,17 @@
     "plansTitle": "After launch: hosting & maintenance",
     "plansSub": "A care plan keeps your site online, fast, and secure. It's pure upkeep, billed separately from development: content changes are covered further down.",
     "plans": [
-      { "name": "Basic", "price": "150 DH", "period": "/ month", "features": ["Hosting included", "Weekly backups", "Software & security updates", "Response within 72h"] },
-      { "name": "Standard", "price": "300 DH", "period": "/ month", "features": ["Everything in Basic", "Uptime monitoring", "Priority fixes", "Response within 48h"] },
-      { "name": "Premium", "price": "500 DH", "period": "/ month", "features": ["Everything in Standard", "Security hardening", "Monthly health report", "Response within 24h"] }
+      { "name": "Basic", "price": "250 DH", "period": "/ month", "features": ["Hosting included", "Weekly backups", "Software & security updates", "Response within 72h"] },
+      { "name": "Standard", "price": "500 DH", "period": "/ month", "features": ["Everything in Basic", "Uptime monitoring", "Priority fixes", "Response within 48h"] },
+      { "name": "Premium", "price": "800 DH", "period": "/ month", "features": ["Everything in Standard", "Security hardening", "Monthly health report", "Response within 24h"] }
     ],
     "plansNote": "Care plan perk: 2 small content updates per month are included, free.",
     "updates": {
       "label": "Content updates",
       "sub": "Pay per change, no subscription. You know the price before anything is touched.",
       "items": [
-        { "name": "Content update", "desc": "A text change, a new price, a photo swap — up to a new section, a gallery, or a menu overhaul.", "price": "from 50 DH", "time": "small changes done within 48h" },
-        { "name": "New page", "desc": "A full new page, designed to match the rest of your site.", "price": "from 300 DH", "time": "" }
+        { "name": "Content update", "desc": "A text change, a new price, a photo swap — up to a new section, a gallery, or a menu overhaul.", "price": "from 100 DH", "time": "small changes done within 48h" },
+        { "name": "New page", "desc": "A full new page, designed to match the rest of your site.", "price": "from 500 DH", "time": "" }
       ],
       "note": "Not sure which one yours is? I'll tell you the price before touching anything.",
       "noteCta": "Send it on WhatsApp"
@@ -300,7 +300,7 @@
       "limit": "This is steady base SEO. For aggressive campaigns — blogs, backlinks, paid ads — I'll tell you honestly when you need a specialist.",
       "ongoing": {
         "name": "Ongoing SEO",
-        "price": "500 DH",
+        "price": "1,000 DH",
         "period": "/ month",
         "features": ["Monthly check of your Google rankings", "Your Google Business Profile kept up to date", "Small content and keyword adjustments", "A short monthly report showing where you stand"]
       }
@@ -318,7 +318,7 @@
   "pricingPreview": {
     "eyebrow": "Pricing",
     "title": "Clear starting prices.",
-    "hosting": "Hosting and maintenance available separately from 150 DH/month.",
+    "hosting": "Hosting and maintenance available separately from 250 DH/month.",
     "cta": "See full pricing details →"
   },
   "contactForm": {

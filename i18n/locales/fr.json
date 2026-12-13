@@ -200,7 +200,7 @@
   },
   "pricing": {
     "seoTitle": "Tarifs - Sites web & applications au Maroc {'|'} Omar Bougma",
-    "seoDescription": "Des prix clairs et fixes en dirhams marocains : page d'atterrissage dès 1 500 DH, site vitrine dès 4 000 DH, site sur mesure dès 7 000 DH, forfaits mensuels dès 150 DH, et mises à jour de contenu dès 50 DH.",
+    "seoDescription": "Des prix clairs et fixes en dirhams marocains : page d'atterrissage dès 2 500 DH, site vitrine dès 5 000 DH, site sur mesure dès 10 000 DH, forfaits mensuels dès 250 DH, et mises à jour de contenu dès 100 DH.",
     "eyebrow": "Tarifs",
     "jump": {
       "aria": "Aller à une section des tarifs",
@@ -236,21 +236,21 @@
     "builds": [
       {
         "name": "Page d'atterrissage",
-        "oldPrice": "2 500 DH",
-        "price": "dès 1 500 DH",
+        "oldPrice": "3 500 DH",
+        "price": "dès 2 500 DH",
         "desc": "Une seule page qui présente votre activité et pousse les visiteurs à vous contacter.",
         "features": ["Une page conçue autour de votre objectif", "Intégration WhatsApp & contact", "2 séries de révisions incluses", "Livrée en une semaine environ"]
       },
       {
         "name": "Site vitrine",
-        "oldPrice": "5 000 DH",
-        "price": "dès 4 000 DH",
+        "oldPrice": "6 500 DH",
+        "price": "dès 5 000 DH",
         "desc": "Un site complet pour votre entreprise : vos services, votre histoire, et la preuve de votre travail.",
         "features": ["3 à 6 pages", "Bases SEO pour Google", "Disponible en français, arabe et anglais", "3 séries de révisions incluses"]
       },
       {
         "name": "Site sur mesure",
-        "price": "dès 7 000 DH",
+        "price": "dès 10 000 DH",
         "priceNote": "Prix non fixe : il dépend du nombre de pages et des fonctionnalités. Vous recevez tout de même un devis fixe avant de commencer.",
         "desc": "Un site entièrement bâti autour de vos besoins : application web, boutique en ligne, ou ce qu'aucun modèle ne permet.",
         "features": ["Pages et fonctionnalités adaptées à vous", "Option application web ou boutique en ligne", "Formation incluse à la livraison", "Le code et les données vous appartiennent"]
@@ -278,17 +278,17 @@
     "plansTitle": "Après le lancement : hébergement & maintenance",
     "plansSub": "Un forfait garde votre site en ligne, rapide et sécurisé. C'est de l'entretien pur, facturé à part du développement : les changements de contenu sont détaillés plus bas.",
     "plans": [
-      { "name": "Basic", "price": "150 DH", "period": "/ mois", "features": ["Hébergement inclus", "Sauvegardes hebdomadaires", "Mises à jour logicielles et de sécurité", "Réponse sous 72 h"] },
-      { "name": "Standard", "price": "300 DH", "period": "/ mois", "features": ["Tout le Basic", "Surveillance de disponibilité", "Corrections prioritaires", "Réponse sous 48 h"] },
-      { "name": "Premium", "price": "500 DH", "period": "/ mois", "features": ["Tout le Standard", "Renforcement de la sécurité", "Rapport mensuel de santé", "Réponse sous 24 h"] }
+      { "name": "Basic", "price": "250 DH", "period": "/ mois", "features": ["Hébergement inclus", "Sauvegardes hebdomadaires", "Mises à jour logicielles et de sécurité", "Réponse sous 72 h"] },
+      { "name": "Standard", "price": "500 DH", "period": "/ mois", "features": ["Tout le Basic", "Surveillance de disponibilité", "Corrections prioritaires", "Réponse sous 48 h"] },
+      { "name": "Premium", "price": "800 DH", "period": "/ mois", "features": ["Tout le Standard", "Renforcement de la sécurité", "Rapport mensuel de santé", "Réponse sous 24 h"] }
     ],
     "plansNote": "Avantage forfait : 2 petites mises à jour de contenu par mois sont incluses, gratuitement.",
     "updates": {
       "label": "Mises à jour de contenu",
       "sub": "Payez à la modification, sans abonnement. Vous connaissez le prix avant qu'on touche à quoi que ce soit.",
       "items": [
-        { "name": "Mise à jour de contenu", "desc": "Un texte à changer, un nouveau prix, une photo à remplacer — jusqu'à une nouvelle section, une galerie ou une refonte de menu.", "price": "dès 50 DH", "time": "petits changements faits sous 48 h" },
-        { "name": "Nouvelle page", "desc": "Une page entière, conçue dans le style du reste de votre site.", "price": "dès 300 DH", "time": "" }
+        { "name": "Mise à jour de contenu", "desc": "Un texte à changer, un nouveau prix, une photo à remplacer — jusqu'à une nouvelle section, une galerie ou une refonte de menu.", "price": "dès 100 DH", "time": "petits changements faits sous 48 h" },
+        { "name": "Nouvelle page", "desc": "Une page entière, conçue dans le style du reste de votre site.", "price": "dès 500 DH", "time": "" }
       ],
       "note": "Pas sûr de la catégorie ? Je vous donne le prix avant d'y toucher.",
       "noteCta": "Envoyez-la sur WhatsApp"
@@ -300,7 +300,7 @@
       "limit": "C'est du SEO de fond, régulier et honnête. Pour les campagnes agressives — blogs, backlinks, publicité — je vous dirai franchement quand il vous faut un spécialiste.",
       "ongoing": {
         "name": "SEO continu",
-        "price": "500 DH",
+        "price": "1 000 DH",
         "period": "/ mois",
         "features": ["Vérification mensuelle de vos positions Google", "Fiche Google Business tenue à jour", "Petits ajustements de contenu et de mots-clés", "Un court rapport mensuel montrant où vous en êtes"]
       }
@@ -318,7 +318,7 @@
   "pricingPreview": {
     "eyebrow": "Tarifs",
     "title": "Des prix de départ clairs.",
-    "hosting": "Hébergement et maintenance disponibles séparément à partir de 150 DH/mois.",
+    "hosting": "Hébergement et maintenance disponibles séparément à partir de 250 DH/mois.",
     "cta": "Voir tous les tarifs en détail →"
   },
   "contactForm": {
