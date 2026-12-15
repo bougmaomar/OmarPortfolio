@@ -16,13 +16,14 @@ const canonical = computed(() => siteUrl + pathFor(locale.value))
 const jsonLd = computed(() => ({
   '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': siteUrl + '/#person',
   name: 'Omar Bougma',
   jobTitle: t('seo.jobTitle'),
   url: siteUrl + '/',
   image: ogImage,
   email: 'contact@omarbougma.com',
   telephone: '+212629071889',
-  address: { '@type': 'PostalAddress', addressLocality: 'Marrakesh', addressCountry: 'MA' },
+  address: { '@type': 'PostalAddress', addressCountry: 'MA' },
   areaServed: { '@type': 'Country', name: 'Morocco' },
   knowsLanguage: ['en', 'fr', 'ar'],
   knowsAbout: [0, 1, 2, 3, 4, 5].map(i => t(`seo.knowsAbout[${i}]`)),
@@ -79,6 +80,7 @@ useHead(() => ({
   script: [
     { type: 'application/ld+json', innerHTML: JSON.stringify(jsonLd.value) },
     { type: 'application/ld+json', innerHTML: JSON.stringify(faqJsonLd.value) },
+    { type: 'application/ld+json', innerHTML: JSON.stringify(businessSchema(siteUrl)) },
   ],
 }))
 </script>

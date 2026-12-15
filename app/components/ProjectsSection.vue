@@ -8,10 +8,10 @@ const media = {
   0: { img: '/projects/bluesky.jpeg', link: '', slug: 'bluesky' },
   1: { img: '/projects/meinledger.jpeg', link: 'https://meinledger.com', slug: 'meinledger' },
   2: { img: '/projects/fintbib.jpeg', link: '', slug: 'fintbib' },
-  3: { img: '/projects/artist.jpeg', link: 'https://abdellahbougma.com', slug: 'artisan' },
+  3: { img: '/projects/artist.jpeg', link: 'https://abdellahbougma.com', slug: 'painter' },
 }
 
-// Order: BlueSky, MeinLedger, Fintbib, then the artisan portfolio
+// Order: BlueSky, MeinLedger, Fintbib, then the painter's portfolio
 // (kept in sync with the /projects page).
 const order = [0, 1, 2, 3]
 
@@ -97,8 +97,12 @@ const failed = reactive({})
                 <div class="pc__body">
                   <p class="eyebrow pc__tag">{{ p.tag }}</p>
                   <h3 class="pc__name serif">{{ p.name }}</h3>
+                  <p class="pc__label">{{ t('projects.beforeLabel') }}</p>
                   <p class="pc__problem">{{ p.problem }}</p>
-                  <p class="pc__outcome">{{ p.outcome }}</p>
+                  <div class="pc__outcome">
+                    <p class="pc__label pc__label--result">{{ t('projects.resultLabel') }}</p>
+                    <p>{{ p.outcome }}</p>
+                  </div>
                   <div v-if="p.link" class="pc__actions">
                     <a
                       :href="p.link"
@@ -221,16 +225,27 @@ const failed = reactive({})
   line-height: 1.2;
   margin-bottom: 16px;
 }
+.pc__label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin-bottom: 6px;
+}
+[dir="rtl"] .pc__label { letter-spacing: 0; }
+.pc__label--result { color: var(--honey); }
 .pc__problem {
-  font-size: clamp(1.02rem, 1.6vw, 1.15rem);
-  color: var(--ink);
+  font-size: 1rem;
+  color: var(--ink-soft);
   line-height: 1.6;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
 }
 .pc__outcome {
-  font-size: 0.95rem;
+  font-size: clamp(1.02rem, 1.6vw, 1.12rem);
   font-weight: 600;
   color: var(--pine);
+  line-height: 1.55;
   border-inline-start: 3px solid var(--honey);
   padding-inline-start: 14px;
 }

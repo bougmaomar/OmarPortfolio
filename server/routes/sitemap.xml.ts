@@ -9,7 +9,8 @@ export default defineEventHandler((event) => {
     { prefix: '/ar', lang: 'ar', isDefault: false },
   ]
 
-  // path: '' is the locale root (kept with a trailing slash); subpages have none.
+  // Every URL ends in a slash, matching canonicals and the host's redirects.
+  // path: '' is the locale root.
   const pages = [
     { path: '', defaultPriority: '1.0', otherPriority: '0.8' },
     { path: '/pricing', defaultPriority: '0.7', otherPriority: '0.6' },
@@ -17,17 +18,21 @@ export default defineEventHandler((event) => {
   ]
 
   const urlFor = (l: (typeof locales)[number], p: (typeof pages)[number]) =>
-    `${base}${l.prefix}${p.path || '/'}`
+    `${base}${l.prefix}${p.path}/`
+
+  // The sitemap is prerendered at build time, so the build date is the date
+  // the pages last changed on the live site.
+  const lastmod = new Date().toISOString().slice(0, 10)
 
   const urls = pages
     .flatMap((p) => {
       const alternates = [
         ...locales.map(l => `<xhtml:link rel="alternate" hreflang="${l.lang}" href="${urlFor(l, p)}"/>`),
-        `<xhtml:link rel="alternate" hreflang="x-default" href="${base}${p.path || '/'}"/>`,
+        `<xhtml:link rel="alternate" hreflang="x-default" href="${base}${p.path}/"/>`,
       ].join('')
       return locales.map(
         l =>
-          `  <url>\n    <loc>${urlFor(l, p)}</loc>\n    ${alternates}\n    <changefreq>monthly</changefreq>\n    <priority>${l.isDefault ? p.defaultPriority : p.otherPriority}</priority>\n  </url>`
+          `  <url>\n    <loc>${urlFor(l, p)}</loc>\n    ${alternates}\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${l.isDefault ? p.defaultPriority : p.otherPriority}</priority>\n  </url>`
       )
     })
     .join('\n')

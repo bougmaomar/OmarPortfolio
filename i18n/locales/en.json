@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Software Developer - Websites & Apps across Morocco {'|'} Omar Bougma",
-    "description": "I build websites, internal tools, and automation for small businesses across Morocco, based in Marrakesh. Fixed quotes, plain language, and software you fully own.",
+    "description": "I build websites, internal tools, and automation for small businesses all across Morocco, remotely or in person. Fixed quotes, plain language, and software you fully own.",
     "jobTitle": "Software Developer",
     "knowsAbout": ["Software development", "Web development", "DevOps", "Security", "Automation", "Internal tools"]
   },
@@ -17,10 +17,10 @@
     "cta": "Let's talk"
   },
   "hero": {
-    "eyebrow": "Software developer · Marrakesh",
+    "eyebrow": "Software developer · All across Morocco",
     "heading": "I build websites and tools that get small businesses more customers and",
     "headingEm": "less busywork",
-    "sub": "Experience building and running real software since 2022. Now helping small businesses across Morocco get results without the jargon. Based in Marrakesh.",
+    "sub": "Experience building and running real software since 2022. Now helping small businesses all across Morocco get results without the jargon, remotely or in person.",
     "cta1": "See my experience",
     "cta2": "Start a conversation",
     "scroll": "Scroll"
@@ -121,14 +121,16 @@
     ],
     "tip": "I'll keep summarizing your world back until you say <strong>\"that's right.\"</strong> There's no pressure to say yes — no works just as well.",
     "closingNote": "\"Lead with the why. The what will take care of itself.\"",
-    "location": "Marrakesh, Morocco",
+    "location": "All across Morocco, remote or in person",
     "formLabel": "Or write here",
     "formSub": "Your name, a way to reach you, and a few words are enough. I reply within 24–48h."
   },
   "projects": {
     "eyebrow": "Selected work",
     "title": "Things I've built.",
-    "intro": "A few projects: the problem, what I built, and where each one stands today.",
+    "intro": "For each project: what it replaced, and what changed.",
+    "beforeLabel": "Before",
+    "resultLabel": "Result",
     "imagePlaceholder": "Screenshot coming soon",
     "maintenanceLink": "→ Keep it running after launch",
     "visit": "Visit the site →",
@@ -137,45 +139,45 @@
     "items": [
       {
         "name": "BlueSky - accounting & budgeting SaaS",
-        "tag": "Financial SaaS · built at a previous employer",
-        "problem": "Companies need one place to handle financial operations, budgeting, and strategic planning, with a forward view of their financial health.",
+        "tag": "Financial SaaS · at a previous employer",
+        "problem": "Accounting, budgets, and reporting were scattered across spreadsheets and separate tools.",
         "built": "BlueSky: an all-in-one financial accounting and budget-planning SaaS, covering revenues, expenses, assets, liabilities, and more, from day-to-day tracking to high-level projections.",
         "tech": "A full-stack SaaS with AI-driven analytics that turn historical data into predictions of financial health.",
-        "outcome": "Built and used in production at a previous employer.",
+        "outcome": "Replaced by one platform, including 6 analytics (BI) screens I built. In production at a previous employer.",
         "note": ""
       },
       {
         "name": "MeinLedger - personal finance tracker",
         "tag": "Solo project · completed",
-        "problem": "People want a clear, simple way to track personal finances without a bloated app.",
+        "problem": "Tracking my finances meant juggling spreadsheets and several banking apps.",
         "built": "Designed, built, and ran a personal finance tracker: net worth, cash flow, spending by category, accounts, goals, and subscriptions.",
         "tech": "A full-stack web app, from database to interface, deployed and maintained end to end, entirely solo.",
-        "outcome": "A completed product I designed, shipped, and operated myself.",
+        "outcome": "Replaced by one dashboard I use every day: net worth, spending, accounts, and goals. Designed, shipped, and hosted solo.",
         "note": ""
       },
       {
         "name": "Fintbib - medical practice platform",
         "tag": "Medical practices · in development",
-        "problem": "Medical practices needed one place to run the patient side of the clinic: not just records, but visits, appointments, and documents too.",
+        "problem": "In a practice, patient records, appointments, visits, and documents live in different places.",
         "built": "A practice-management platform: patient profiles and history, visits and diagnoses, appointments, document management, and insurance, all in one place.",
         "tech": "A full-stack web app built privacy- and compliance-first, for medical establishments.",
-        "outcome": "In development, pending regulatory approval before handling real patient data.",
+        "outcome": "One platform for the whole patient journey. In development, pending regulatory approval: shown with fictional data.",
         "note": "Shown with fictional sample data only."
       },
       {
-        "name": "Abdellah Bougma - artisan portfolio",
+        "name": "Abdellah Bougma – painter's portfolio",
         "tag": "Client project",
-        "problem": "A Moroccan artisan needed an elegant online home for his craft and gallery.",
+        "problem": "His paintings needed a home of his own, to show buyers and galleries.",
         "built": "A portfolio site with his story, his process, and a gallery of his work, designed around his taste.",
         "tech": "A custom site, designed and built to match his style.",
-        "outcome": "Delivered for a real client.",
+        "outcome": "A site that matches his style, with his story and gallery, shared in a single link. Delivered and live.",
         "note": ""
       }
     ]
   },
   "projectsPage": {
     "seoTitle": "Projects - a closer look at what I've built {'|'} Omar Bougma",
-    "seoDescription": "A closer look at projects I've built: a Moroccan artisan portfolio, MeinLedger, Fintbib, and BlueSky — the problem, what I built, and where each one stands.",
+    "seoDescription": "A closer look at projects I've built: a Moroccan painter's portfolio, MeinLedger, Fintbib, and BlueSky — the problem, what I built, and where each one stands.",
     "eyebrow": "Selected work",
     "title": "A closer look at what I've built.",
     "intro": "The same projects, with more room: the problem behind each one, what I built, a few more screens, and where it stands today.",
@@ -320,7 +322,7 @@
     }
   },
   "journey": {
-    "seoTitle": "About - full-stack developer & DevOps engineer in Marrakesh {'|'} Omar Bougma",
+    "seoTitle": "About - full-stack developer & DevOps engineer in Morocco {'|'} Omar Bougma",
     "seoDescription": "From an internship at FST Marrakech to 3.5 years at an agency as a DevOps engineer and full-stack developer, to products I design and self-host alone. Experience, skills, education, and languages.",
     "eyebrow": "About",
     "title1": "Since 2022, I've been learning how systems",

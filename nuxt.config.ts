@@ -8,7 +8,8 @@ export default defineNuxtConfig({
     preset: 'static',
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/en/', '/ar/', '/pricing', '/en/pricing', '/ar/pricing', '/about', '/en/about', '/ar/about','/projects', '/en/projects', '/ar/projects', '/sitemap.xml', '/robots.txt'],
+      // Trailing-slash form everywhere: Cloudflare Pages 308-redirects /x to /x/.
+      routes: ['/', '/en/', '/ar/', '/pricing/', '/en/pricing/', '/ar/pricing/', '/about/', '/en/about/', '/ar/about/', '/sitemap.xml', '/robots.txt'],
       failOnError: false,
     },
   },
@@ -21,6 +22,11 @@ export default defineNuxtConfig({
       // lets the form send to the inbox it was created for). Set at build time.
       web3formsKey: process.env.NUXT_PUBLIC_WEB3FORMS_KEY || '',
     },
+  },
+  // Every <NuxtLink> gets a trailing slash, matching the canonical URLs and the
+  // host's redirects, so internal links never go through a redirect.
+  experimental: {
+    defaults: { nuxtLink: { trailingSlash: 'append' } },
   },
   modules: ['@nuxtjs/i18n'],
   i18n: {
@@ -66,6 +72,11 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'icon', type: 'image/png', sizes: '96x96', href: '/favicon-96x96.png' },
+        { rel: 'icon', type: 'image/png', sizes: '48x48', href: '/favicon-48x48.png' },
+        { rel: 'shortcut icon', href: '/favicon.ico' },
+        { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' },
+        { rel: 'manifest', href: '/site.webmanifest' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

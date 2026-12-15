@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Développeur web au Maroc - création & maintenance de sites {'|'} Omar Bougma",
-    "description": "Création de site web à Marrakech et partout au Maroc : sites, applications, automatisation, hébergement et maintenance. Développeur web : devis fixes, langage clair, et un site qui vous appartient.",
+    "description": "Création de site web partout au Maroc : sites, applications, automatisation, hébergement et maintenance. Je travaille à distance ou sur place, où que vous soyez. Devis fixes, langage clair, et un site qui vous appartient.",
     "jobTitle": "Développeur logiciel",
     "knowsAbout": ["Développement logiciel", "Développement web", "DevOps", "Sécurité", "Automatisation", "Outils internes"]
   },
@@ -17,10 +17,10 @@
     "cta": "Discutons"
   },
   "hero": {
-    "eyebrow": "Développeur logiciel · Marrakech",
+    "eyebrow": "Développeur logiciel · Partout au Maroc",
     "heading": "Je crée des sites et des outils qui apportent plus de clients aux petites entreprises et",
     "headingEm": "moins de tâches ingrates",
-    "sub": "De l'expérience à construire et faire tourner de vrais logiciels depuis 2022. Aujourd'hui au service des petites entreprises partout au Maroc, basé à Marrakech.",
+    "sub": "De l'expérience à construire et faire tourner de vrais logiciels depuis 2022. Aujourd'hui au service des petites entreprises partout au Maroc, à distance ou sur place.",
     "cta1": "Voir mon expérience",
     "cta2": "Démarrer une conversation",
     "scroll": "Défiler"
@@ -121,14 +121,16 @@
     ],
     "tip": "Je continuerai à résumer votre monde jusqu'à ce que vous disiez <strong>« c'est ça »</strong>. Aucune pression à dire oui — non convient tout aussi bien.",
     "closingNote": "« Commencez par le pourquoi. Le quoi s'en occupera. »",
-    "location": "Marrakech, Maroc",
+    "location": "Partout au Maroc, à distance ou sur place",
     "formLabel": "Ou écrivez ici",
     "formSub": "Votre nom, un moyen de vous joindre et quelques mots suffisent. Je réponds sous 24 à 48 h."
   },
   "projects": {
     "eyebrow": "Travaux sélectionnés",
     "title": "Ce que j'ai construit.",
-    "intro": "Quelques projets : le problème, ce que j'ai construit, et où en est chacun aujourd'hui.",
+    "intro": "Pour chaque projet : ce qu'il a remplacé, et ce qu'il a changé.",
+    "beforeLabel": "Avant",
+    "resultLabel": "Résultat",
     "imagePlaceholder": "Capture d'écran à venir",
     "maintenanceLink": "→ Le garder en marche après le lancement",
     "visit": "Voir le site →",
@@ -137,45 +139,45 @@
     "items": [
       {
         "name": "BlueSky - SaaS de comptabilité & budgétisation",
-        "tag": "SaaS financier · réalisé chez un ancien employeur",
-        "problem": "Les entreprises ont besoin d'un seul endroit pour gérer leurs opérations financières, la budgétisation et la planification stratégique, avec une vision prospective de leur santé financière.",
+        "tag": "SaaS financier · chez un ancien employeur",
+        "problem": "La comptabilité, les budgets et le reporting étaient éparpillés entre des tableurs et des outils séparés.",
         "built": "BlueSky : un SaaS tout-en-un de comptabilité et de planification budgétaire, couvrant revenus, dépenses, actifs, passifs et plus, du suivi quotidien aux projections à haut niveau.",
         "tech": "Un SaaS full-stack avec des analyses pilotées par l'IA qui transforment les données historiques en prévisions de santé financière.",
-        "outcome": "Construit et utilisé en production chez un ancien employeur.",
+        "outcome": "Remplacés par une seule plateforme, dont 6 écrans d'analyse (BI) que j'ai construits. En production chez un ancien employeur.",
         "note": ""
       },
       {
         "name": "MeinLedger - suivi de finances personnelles",
         "tag": "Projet solo · terminé",
-        "problem": "Les gens veulent suivre leurs finances de façon claire et simple, sans application surchargée.",
+        "problem": "Suivre mes finances voulait dire jongler entre des tableurs et plusieurs applis bancaires.",
         "built": "Conçu, construit et exploité : valeur nette, trésorerie, dépenses par catégorie, comptes, objectifs et abonnements.",
         "tech": "Une application web full-stack, de la base de données à l'interface, déployée et maintenue de bout en bout, entièrement en solo.",
-        "outcome": "Un produit terminé que j'ai conçu, livré et exploité moi-même.",
+        "outcome": "Remplacés par un seul tableau de bord que j'utilise chaque jour : valeur nette, dépenses, comptes et objectifs. Conçu, livré et hébergé seul.",
         "note": ""
       },
       {
         "name": "Fintbib - plateforme de gestion de cabinet médical",
         "tag": "Cabinets médicaux · en développement",
-        "problem": "Les cabinets avaient besoin d'un seul endroit pour gérer tout le côté patient : pas seulement les dossiers, mais aussi les visites, les rendez-vous et les documents.",
+        "problem": "Dans un cabinet, dossiers patients, rendez-vous, visites et documents vivent à des endroits différents.",
         "built": "Une plateforme de gestion de cabinet : profils et historique patients, visites et diagnostics, rendez-vous, gestion des documents et assurance, le tout en un seul endroit.",
         "tech": "Une application web full-stack, conçue priorité à la confidentialité et à la conformité, pour les établissements médicaux.",
-        "outcome": "En développement, en attente d'approbation réglementaire avant de traiter de vraies données patients.",
+        "outcome": "Une seule plateforme pour tout le parcours patient. En développement, en attente d'approbation réglementaire : présentée avec des données fictives.",
         "note": "Affiché avec des données fictives uniquement."
       },
       {
-        "name": "Abdellah Bougma - portfolio d'artisan",
+        "name": "Abdellah Bougma – portfolio d'artiste peintre",
         "tag": "Projet client",
-        "problem": "Un artisan marocain avait besoin d'un espace en ligne élégant pour son art et sa galerie.",
+        "problem": "Ses tableaux avaient besoin d'une vitrine à lui, à montrer aux acheteurs et aux galeries.",
         "built": "Un site portfolio avec son histoire, sa démarche et une galerie de ses œuvres, conçu autour de son goût.",
         "tech": "Un site sur mesure, conçu et construit pour correspondre à son style.",
-        "outcome": "Livré pour un vrai client.",
+        "outcome": "Un site à son image, avec son histoire et sa galerie, qu'il partage en un seul lien. Livré et en ligne.",
         "note": ""
       }
     ]
   },
   "projectsPage": {
     "seoTitle": "Projets - un regard de plus près sur ce que j'ai construit {'|'} Omar Bougma",
-    "seoDescription": "Un regard de plus près sur mes projets : le portfolio d'un artisan marocain, MeinLedger, Fintbib et BlueSky — le problème, ce que j'ai construit, et où en est chacun.",
+    "seoDescription": "Un regard de plus près sur mes projets : le portfolio d'un artiste peintre marocain, MeinLedger, Fintbib et BlueSky — le problème, ce que j'ai construit, et où en est chacun.",
     "eyebrow": "Travaux sélectionnés",
     "title": "Un regard de plus près sur ce que j'ai construit.",
     "intro": "Les mêmes projets, avec plus d'espace : le problème derrière chacun, ce que j'ai construit, quelques écrans de plus, et où en est le projet aujourd'hui.",
@@ -320,7 +322,7 @@
     }
   },
   "journey": {
-    "seoTitle": "Parcours - développeur full-stack & ingénieur DevOps à Marrakech {'|'} Omar Bougma",
+    "seoTitle": "Parcours - développeur full-stack & ingénieur DevOps au Maroc {'|'} Omar Bougma",
     "seoDescription": "Du stage à la FST Marrakech à 3,5 ans en agence comme ingénieur DevOps et développeur full-stack, jusqu'à des produits conçus et auto-hébergés seul. Expérience, compétences, formation et langues.",
     "eyebrow": "Parcours",
     "title1": "Depuis 2022, j'apprends comment les systèmes",

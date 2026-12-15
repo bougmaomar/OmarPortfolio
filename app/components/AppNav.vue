@@ -52,17 +52,15 @@ watch(locale, async () => {
 // Section links carry the locale home path so they also work from other
 // pages (e.g. /pricing). On the home page the browser treats them as
 // same-page hash links and just scrolls.
-const homePath = computed(() => {
-  const p = localePath('/')
-  return p.endsWith('/') ? p : p + '/'
-})
+const slash = (p) => (p.endsWith('/') ? p : p + '/')
+const homePath = computed(() => slash(localePath('/')))
 
 const links = computed(() => [
-  { label: t('nav.journey'), href: localePath('/about') },
+  { label: t('nav.journey'), href: slash(localePath('/about')) },
   { label: t('nav.projects'), href: `${homePath.value}#projects` },
   { label: t('nav.services'), href: `${homePath.value}#services` },
   { label: t('nav.process'), href: `${homePath.value}#process` },
-  { label: t('nav.pricing'), href: localePath('/pricing') },
+  { label: t('nav.pricing'), href: slash(localePath('/pricing')) },
   { label: t('nav.faq'), href: `${homePath.value}#faq` },
 ])
 

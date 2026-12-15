@@ -1,6 +1,8 @@
 // Per-locale head for a subpage: lang/dir, title, description, canonical,
 // hreflang alternates, and OG/Twitter cards. `path` is the unprefixed route
 // (e.g. '/pricing'); French is the default locale and carries no prefix.
+// URLs always end in a slash: the host 308-redirects /pricing to /pricing/.
+// Also adds JSON-LD: the business (ProfessionalService) and a breadcrumb.
 export function usePageSeo({ path, titleKey, descriptionKey }) {
   const { locale, locales, t } = useI18n()
   const config = useRuntimeConfig()
@@ -13,7 +15,17 @@ export function usePageSeo({ path, titleKey, descriptionKey }) {
     locales.value.find(l => l.code === locale.value)
   )
 
-  const pathFor = (code) => (code === 'fr' ? path : `/${code}${path}`)
+  const slashed = path.endsWith('/') ? path : path + '/'
+  const pathFor = (code) => (code === 'fr' ? slashed : `/${code}${slashed}`)
+  const homeFor = (code) => (code === 'fr' ? '/' : `/${code}/`)
+  const breadcrumb = computed(() => ({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Omar Bougma', item: siteUrl + homeFor(locale.value) },
+      { '@type': 'ListItem', position: 2, name: t(titleKey), item: canonical.value },
+    ],
+  }))
   const canonical = computed(() => siteUrl + pathFor(locale.value))
 
   useHead(() => ({
@@ -29,7 +41,11 @@ export function usePageSeo({ path, titleKey, descriptionKey }) {
         hreflang: l.language,
         href: siteUrl + pathFor(l.code),
       })),
-      { rel: 'alternate', hreflang: 'x-default', href: siteUrl + path },
+      { rel: 'alternate', hreflang: 'x-default', href: siteUrl + slashed },
+    ],
+    script: [
+      { type: 'application/ld+json', innerHTML: JSON.stringify(businessSchema(siteUrl)) },
+      { type: 'application/ld+json', innerHTML: JSON.stringify(breadcrumb.value) },
     ],
     meta: [
       { name: 'description', content: t(descriptionKey) },
